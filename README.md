@@ -103,7 +103,7 @@ The clever part isn't the adding up. It's that **the machine can find good knob 
 
 > 🎬 **New to this?** Watch the 71-second explainer video at the top of the page first. Its full script is in [`video-script.md`](video-script.md).
 
-1. **Open** `perceptron.html` in any modern web browser (Chrome, Edge, Firefox or Safari). It works on laptops, tablets and phones.
+1. **Open** `index.html` in any modern web browser (Chrome, Edge, Firefox or Safari). It works on laptops, tablets and phones.
 2. The page loads the **X vs O** task, with all knobs at zero. The needle sits in the middle because the machine has no opinion yet.
 3. Press **▶ Auto-train** and watch:
    - an example pattern appears on the switches
@@ -350,7 +350,7 @@ Suggested discussion questions:
 
 ## Technical details
 
-- **Single self-contained file**: HTML, CSS and JavaScript all in `perceptron.html`. There's no build step and no framework.
+- **Single self-contained file**: HTML, CSS and JavaScript all in `index.html`. There's no build step and no framework.
 - **External dependency**: Google Fonts (DM Sans and JetBrains Mono) only. If they can't load, the page falls back to system fonts and still works fully offline.
 - **No data collected**: nothing is saved or sent anywhere. Refreshing the page resets everything.
 - **Browser support**: current versions of Chrome, Edge, Firefox and Safari, on desktop and mobile.
@@ -360,7 +360,7 @@ Suggested discussion questions:
 
 ```
 perceptron-bench/
-├── perceptron.html          ← the whole app (with explainer video at the top)
+├── index.html               ← the whole app (with explainer video at the top)
 ├── README.md                ← this document
 ├── video-script.md          ← narration script for the explainer video
 ├── media/
@@ -381,10 +381,10 @@ perceptron-bench/
 
 ### Hosting
 
-- **GitHub Pages**: add the file to a repository (renaming it to `index.html` if you want it as the landing page), then enable Pages in the repository settings.
+- **GitHub Pages**: add the file to a repository (`index.html`, plus the `media/` folder for the video), then enable Pages in the repository settings.
 - **Moodle or another VLE**: upload the file as a *File* resource set to open in a new window, or host it elsewhere and link or embed it with an iframe.
 - **Locally**: just double-click the file.
-- **The explainer video** plays from `media/`. To use a hosted copy instead (YouTube, Vimeo, Panopto, Stream), put its *embed* URL in the `data-embed` attribute near the top of `perceptron.html`, and the page will show it in an iframe.
+- **The explainer video** plays from `media/`. To use a hosted copy instead (YouTube, Vimeo, Panopto, Stream), put its *embed* URL in the `data-embed` attribute near the top of `index.html`, and the page will show it in an iframe.
 
 ### Key settings (in the script)
 
@@ -421,3 +421,7 @@ perceptron-bench/
 ---
 
 *Perceptron Bench: one neuron, seventeen knobs, and the idea behind modern AI.*
+
+## Licence
+
+Perceptron Bench is © 2026 Martin Reid and released under the [MIT Licence](LICENSE). You're welcome to reuse and adapt it, as long as you keep the copyright and licence notice.
